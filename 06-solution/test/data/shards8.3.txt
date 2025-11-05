@@ -1,0 +1,10 @@
+word021: 3 file028.txt, file034.txt, file069.txt
+word022: 1 file021.txt
+word023: 2 file036.txt, file078.txt
+word024: 3 file032.txt, file048.txt, file070.txt
+word025: 3 file007.txt, file021.txt, file061.txt
+word026: 2 file054.txt, file059.txt
+word027: 4 file010.txt, file036.txt, file067.txt, file080.txt
+word028: 2 file012.txt, file072.txt
+word029: 5 file018.txt, file058.txt, file062.txt, file076.txt, file079.txt
+word030: 3 file029.txt, file035.txt, file045.txt

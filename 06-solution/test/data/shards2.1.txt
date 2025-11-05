@@ -1,0 +1,38 @@
+word001: 3 file003.txt, file017.txt, file035.txt
+word002: 4 file002.txt, file007.txt, file030.txt, file050.txt
+word003: 2 file013.txt, file044.txt
+word004: 5 file001.txt, file021.txt, file033.txt, file042.txt, file079.txt
+word005: 2 file025.txt, file065.txt
+word006: 3 file005.txt, file029.txt, file076.txt
+word007: 1 file012.txt
+word008: 3 file010.txt, file011.txt, file013.txt
+word009: 4 file014.txt, file051.txt, file062.txt, file078.txt
+word010: 2 file020.txt, file045.txt
+word011: 2 file011.txt, file060.txt
+word012: 1 file057.txt
+word013: 5 file015.txt, file033.txt, file038.txt, file052.txt, file077.txt
+word014: 3 file019.txt, file025.txt, file080.txt
+word015: 2 file013.txt, file071.txt
+word016: 4 file009.txt, file018.txt, file022.txt, file063.txt
+word017: 6 file006.txt, file030.txt, file040.txt, file058.txt, file062.txt, file067.txt
+word018: 3 file037.txt, file056.txt, file066.txt
+word019: 1 file008.txt
+word020: 2 file016.txt, file074.txt
+word021: 3 file028.txt, file034.txt, file069.txt
+word022: 1 file021.txt
+word023: 2 file036.txt, file078.txt
+word024: 3 file032.txt, file048.txt, file070.txt
+word025: 3 file007.txt, file021.txt, file061.txt
+word026: 2 file054.txt, file059.txt
+word027: 4 file010.txt, file036.txt, file067.txt, file080.txt
+word028: 2 file012.txt, file072.txt
+word029: 5 file018.txt, file058.txt, file062.txt, file076.txt, file079.txt
+word030: 3 file029.txt, file035.txt, file045.txt
+word031: 2 file025.txt, file037.txt
+word032: 4 file006.txt, file026.txt, file059.txt, file069.txt
+word033: 3 file027.txt, file031.txt, file050.txt
+word034: 1 file055.txt
+word035: 3 file005.txt, file022.txt, file032.txt
+word036: 3 file019.txt, file047.txt, file062.txt
+word037: 4 file039.txt, file050.txt, file051.txt, file070.txt
+word038: 3 file017.txt, file043.txt, file074.txt
