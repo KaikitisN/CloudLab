@@ -1,0 +1,42 @@
+word039: 2 server107, server118
+word040: 1 server177
+word041: 2 server124, server173
+word042: 2 server137, server159
+word043: 4 server109, server165, server173, server180
+word044: 2 server116, server168
+word045: 3 server130, server134, server166
+word046: 1 server115
+word047: 4 server103, server111, server129, server146
+word048: 2 server116, server148
+word049: 3 server105, server142, server175
+word050: 4 server132, server141, server165, server172
+word051: 2 server114, server169
+word052: 3 server135, server169, server171
+word053: 1 server151
+word054: 3 server123, server149, server177
+word055: 2 server120, server125
+word056: 3 server121, server150, server157
+word057: 3 server102, server124, server162
+word058: 3 server128, server145, server175
+word059: 2 server128, server178
+word060: 3 server108, server141, server156
+word061: 2 server117, server170
+word062: 2 server107, server154
+word063: 3 server119, server129, server163
+word064: 2 server139, server171
+word065: 2 server145, server147
+word066: 3 server122, server138, server152
+word067: 1 server180
+word068: 2 server160, server166
+word069: 3 server103, server130, server153
+word070: 2 server112, server136
+word071: 1 server155
+word072: 4 server102, server123, server159, server176
+word073: 2 server132, server140
+word074: 2 server111, server120
+word075: 1 server131
+word076: 3 server101, server114, server161
+word077: 2 server108, server148
+word078: 3 server109, server126, server173
+word079: 1 server152
+word080: 2 server134, server149
