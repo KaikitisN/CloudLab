@@ -1,0 +1,10 @@
+word021: 3 server128, server134, server169
+word022: 1 server121
+word023: 2 server136, server178
+word024: 3 server132, server148, server170
+word025: 3 server107, server121, server161
+word026: 2 server154, server159
+word027: 4 server110, server136, server167, server180
+word028: 2 server112, server172
+word029: 5 server118, server158, server162, server176, server179
+word030: 3 server129, server135, server145

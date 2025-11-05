@@ -1,0 +1,21 @@
+word060: 3 server108, server141, server156
+word061: 2 server117, server170
+word062: 2 server107, server154
+word063: 3 server119, server129, server163
+word064: 2 server139, server171
+word065: 2 server145, server147
+word066: 3 server122, server138, server152
+word067: 1 server180
+word068: 2 server160, server166
+word069: 3 server103, server130, server153
+word070: 2 server112, server136
+word071: 1 server155
+word072: 4 server102, server123, server159, server176
+word073: 2 server132, server140
+word074: 2 server111, server120
+word075: 1 server131
+word076: 3 server101, server114, server161
+word077: 2 server108, server148
+word078: 3 server109, server126, server173
+word079: 1 server152
+word080: 2 server134, server149
